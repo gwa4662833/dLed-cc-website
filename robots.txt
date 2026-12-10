@@ -1,1 +1,4 @@
-User-agent: *\nAllow: /\n\nSitemap: https://www.died.cc/sitemap.xml\n
+User-agent: *
+Allow: /
+
+Sitemap: https://www.dled.cc/sitemap.xml
