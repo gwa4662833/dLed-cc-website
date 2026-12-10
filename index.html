@@ -1,10 +1,40 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>大极照明 DLED · 专业LED照明解决方案服务商 / Professional LED Lighting Solutions</title>
-<meta name="description" content="大极照明 DLED · 商业、装饰与户外LED照明产品与整体方案 / Commercial, decorative & outdoor LED lighting products and solutions.">
+<title>DLED Lighting · LED Lighting Manufacturer &amp; Solutions | 大极照明</title>
+<meta name="description" content="DLED Lighting (大极照明) — LED lighting manufacturer in Jiangmen, China. Commercial, decorative, ceiling fan and outdoor lighting with lighting design and OEM/ODM service.">
+<link rel="canonical" href="https://www.dled.cc/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DLED Lighting">
+<meta property="og:title" content="DLED Lighting · LED Lighting Manufacturer &amp; Solutions">
+<meta property="og:description" content="Commercial, decorative, ceiling fan and outdoor LED lighting from a manufacturer in Jiangmen, China. Lighting design and OEM/ODM supported.">
+<meta property="og:url" content="https://www.dled.cc/">
+<meta property="og:image" content="https://www.dled.cc/images/hero-bg.jpg">
+<meta property="og:image:alt" content="DLED LED lighting solutions">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DLED Lighting · LED Lighting Manufacturer &amp; Solutions">
+<meta name="twitter:description" content="Commercial, decorative, ceiling fan and outdoor LED lighting from a manufacturer in Jiangmen, China.">
+<meta name="twitter:image" content="https://www.dled.cc/images/hero-bg.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "DLED Lighting",
+  "alternateName": "大极照明",
+  "url": "https://www.dled.cc/",
+  "logo": "https://www.dled.cc/images/logo.png",
+  "description": "LED lighting manufacturer in Jiangmen, Guangdong, China. Commercial, decorative, ceiling fan and outdoor lighting with lighting design and OEM/ODM service.",
+  "email": "DGDHLAMP@OUTLOOK.COM",
+  "address": { "@type": "PostalAddress", "addressLocality": "Jiangmen", "addressRegion": "Guangdong", "addressCountry": "CN" },
+  "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "email": "DGDHLAMP@OUTLOOK.COM", "availableLanguage": ["en", "zh"] },
+  "knowsAbout": ["LED lighting", "commercial lighting", "decorative lighting", "ceiling fan light", "outdoor lighting"]
+}
+</script>
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
 <style>
 /* ============================================================
@@ -477,7 +507,7 @@ window.SITE_DATA = {
   <div class="wrap hero-inner">
     <div>
       <span class="hero-badge" id="heroBadge"></span>
-      <h1><span id="heroTitleA"></span><br><em id="heroTitleB"></em></h1>
+      <h1><span id="heroTitleA">Light the Space</span><br><em id="heroTitleB">Perfect the Craft</em></h1>
       <p class="hero-desc" id="heroDesc"></p>
       <div class="hero-ctas">
         <a class="btn btn--gold" id="heroCta1" href="#products"></a>
@@ -679,7 +709,8 @@ window.SITE_DATA = {
    ============================================================ */
 (function(){
   var D = window.SITE_DATA;
-  var lang = 'zh';
+  var lang = 'en';
+  try { var qp = new URLSearchParams(location.search).get('lang'); if (qp === 'zh' || qp === 'en') { lang = qp; } } catch (e) {}
   var prodFilter = 'all';
   var prodPageSize = 9;
   var prodShown = prodPageSize;
@@ -818,7 +849,7 @@ window.SITE_DATA = {
     document.getElementById('copyright').textContent = '© ' + new Date().getFullYear() + ' ' + f.copyright;
     document.getElementById('footHint').textContent = lang === 'zh' ? '内容可在 window.SITE_DATA 数据区后台修改' : 'Editable via window.SITE_DATA';
 
-    document.title = (lang === 'zh' ? brandZh + ' ' + brandEn + ' · ' + h.titleA + ' ' + h.titleB : brandEn + ' · ' + h.titleA + ' ' + h.titleB);
+    document.title = (lang === 'zh' ? brandZh + ' ' + brandEn + ' · 专业LED照明解决方案服务商' : 'DLED Lighting · LED Lighting Manufacturer & Solutions');
 
     /* 语言切换高亮 */
     document.querySelectorAll('#langSwitch button').forEach(function(b){
