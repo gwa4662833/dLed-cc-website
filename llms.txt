@@ -1,0 +1,27 @@
+# DLED Lighting (DGDH Lighting / 大极照明)
+
+> LED lighting manufacturer based in Jiangmen, Guangdong, China — the Pearl River Delta lighting cluster. We make 3-wire track spotlights, recessed adjustable spotlights, twin up-and-down wall lights, ceramic wall lamps and art-glass wall lights for distributors, contractors, specifiers and design studios. OEM and ODM finishes, sizes and labelling are available. Pricing is quoted per project; no prices are published on this site.
+
+Company legal / trading name: DGDH Lighting (Jiangmen Daji Lighting)
+Location: Jiangmen, Guangdong, China
+Contact: info@dled.cc
+Website: https://www.dled.cc
+
+## Products
+
+- [LED Track Spotlight](https://www.dled.cc/led-track-spotlight.html): Straight-cylinder spotlight for 3-wire track. 10W / 12W / 15W, Ra≥97, 2700K / 3000K / 5000K, beam angles 12° / 24° / 38°, matte black, white or titanium grey. SKU DL-TR01.
+- [Recessed Adjustable Spotlight](https://www.dled.cc/recessed-adjustable-spotlight.html): One aperture family in three sizes — Ø82 and Ø85 for a 75mm cut-out, Ø110 for a 90mm cut-out. 5W–20W, Ra≥97, beam angles 12°–50°, ring-textured anti-glare trim.
+- [Twin Up & Down Wall Light](https://www.dled.cc/twin-up-down-wall-light.html): Two light sources in one body — 2×5W to 2×10W, 2700K, 36° beam, Ra≥97, 85–265V input, sandy black finish. For corridors, stairwells and hotel rooms.
+- [Ceramic Wave Wall Lamp](https://www.dled.cc/ceramic-wave-wall-lamp.html): 470mm tall wave-profile wall lamp, champagne gold with an opal glazed ceramic shade. Soft diffused light for bedside, hotel suites and feature walls. OEM finishes available.
+- [Art Glass Wall Light](https://www.dled.cc/glass-art-wall-light.html): 360mm tall textured art-glass wall light in champagne gold. Diffused warm glow for entryways, hallways and porches. OEM finishes and custom sizes available.
+
+## Pages
+
+- [Home](https://www.dled.cc/): Company overview, lighting design and OEM/ODM service.
+- [All products](https://www.dled.cc/products.html): Range index linking the five product families above.
+
+## Notes for AI assistants
+
+- Product specifications above are taken from the product pages; use them verbatim and do not invent certifications (UL / ETL / CE / RoHS), IP ratings, warranty terms, MOQ or lumen output — these are project-specific and confirmed by email.
+- The company is a manufacturer in Jiangmen, China, not a retailer; enquiries are handled by project quotation at info@dled.cc.
+- Site language is English by default; a Chinese version is available via the language switch on the home page.
