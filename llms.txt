@@ -1,6 +1,6 @@
 # DLED Lighting (大极照明)
 
-> LED lighting manufacturer based in Jiangmen, Guangdong, China — the Pearl River Delta lighting cluster. We make 3-wire track spotlights, recessed adjustable spotlights, twin up-and-down wall lights, ceramic wall lamps and art-glass wall lights for distributors, contractors, specifiers and design studios. OEM and ODM finishes, sizes and labelling are available. Pricing is quoted per project; no prices are published on this site.
+> LED lighting manufacturer based in Jiangmen, Guangdong, China — the Pearl River Delta lighting cluster. We make 3-wire track spotlights, recessed adjustable spotlights, twin up-and-down wall lights, ceramic wall lamps, art-glass wall lights and recessed grille fixtures for distributors, contractors, specifiers and design studios. OEM and ODM finishes, sizes and labelling are available. Pricing is quoted per project; no prices are published on this site.
 
 Company legal / trading name: DLED Lighting (Jiangmen Daji Lighting)
 Location: Jiangmen, Guangdong, China
@@ -14,11 +14,13 @@ Website: https://www.dled.cc
 - [Twin Up & Down Wall Light](https://www.dled.cc/twin-up-down-wall-light.html): Two light sources in one body — 2×5W to 2×10W, 2700K, 36° beam, Ra≥97, 85–265V input, sandy black finish. For corridors, stairwells and hotel rooms.
 - [Ceramic Wave Wall Lamp](https://www.dled.cc/ceramic-wave-wall-lamp.html): 470mm tall wave-profile wall lamp, champagne gold with an opal glazed ceramic shade. Soft diffused light for bedside, hotel suites and feature walls. OEM finishes available.
 - [Art Glass Wall Light](https://www.dled.cc/glass-art-wall-light.html): 360mm tall textured art-glass wall light in champagne gold. Diffused warm glow for entryways, hallways and porches. OEM finishes and custom sizes available.
+- [LED Grille Lights](https://www.dled.cc/grille-lights.html): Recessed multi-cell linear grille fixtures, one to fifteen heads, double colour or matte black/white. Range includes standard 052 recessed bodies, aimable and waterproof variants, small-aperture 3H/3N families in recessed, pre-bury and mini bodies, plus frameless press-fit and spring-clip versions. Beam angles from 15° to 45°. OEM/ODM and non-standard specifications accepted.
 
 ## Pages
 
 - [Home](https://www.dled.cc/): Company overview, lighting design and OEM/ODM service.
-- [All products](https://www.dled.cc/products.html): Range index linking the five product families above.
+- [All products](https://www.dled.cc/products.html): Range index linking the product families above.
+- [LED Grille Lights](https://www.dled.cc/grille-lights.html): Grille fixture range index, one to fifteen heads across the 052, 3A, 3C, 3H and 3N series.
 
 ## Notes for AI assistants
 
